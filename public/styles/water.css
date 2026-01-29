@@ -1,0 +1,117 @@
+body {
+    overflow-x: hidden;
+    padding-top: 64px; 
+    padding-left: 90px;
+}
+
+
+.sidebar {
+    position: fixed;
+    top: 64px;         
+    left: 0;
+    width: 90px;
+    height: calc(100vh - 64px);
+    background: #212529;
+    transition: 0.3s;
+    z-index: 1001;
+}
+.card{
+    margin-top: 20px;
+    background-color: #d8f0db;
+    transition:  background-color 0.7s ease;
+    cursor: pointer;
+}
+.card:hover{
+    transition: 0.1s;
+    transform: scale(0.97);
+    background-color: rgb(208, 255, 229);
+}
+.sidebar:hover {
+    width: 220px;
+}
+.drink-img{
+    width: 100px;
+    margin-left: 0px;
+    height: auto; 
+  }
+.sidebar .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: rgb(255, 255, 255);
+    white-space: nowrap;
+    transition: color 0.2s ease;
+    transition: 0.2s ease;
+    
+}
+
+.sidebar .nav-link span {
+    opacity: 0;
+    transition: 0.2s;
+    
+}
+
+.sidebar:hover .nav-link span {
+    opacity: 1;
+}
+
+.sidebar .nav-link:hover {
+    border-radius: 40px;
+    transform: scale(1.1);
+    color: #ffffff
+}
+.topbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 64px;
+    width: 100%;
+    background: #212529;
+    z-index: 1000;
+    
+}
+
+.filter {
+    margin-left: 80%;
+    height: 50px;
+    width: clamp(180px, 14vw, 260px);
+    background: #212529;
+    margin-top: 12px;
+    border-radius: 20px 0px 0px 20px;
+    position: fixed;
+    top: 64px;
+    z-index: 2000;
+    
+}
+
+.search-box {
+    background: rgba(255,255,255,0.15);
+    padding: 6px 12px;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.search-box i {
+    color: white;
+}
+
+.search-box input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    width: 180px;
+}
+
+.search-box input::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+
+.icon2{
+    color: rgb(255, 102, 0);
+}
+.txt2{
+    color: rgb(255, 102, 0);
+}

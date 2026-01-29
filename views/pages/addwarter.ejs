@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+
+    <link rel="stylesheet" href="/styles/addpages.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+
+<div class="d-flex">
+    <%- include('../partials/nav') %>
+    <div class="flex-fill">
+        <%- include('../partials/topbar2', { title }) %>
+        <div class="content-center">
+            <div class="div-inpt">
+              <input class="inpt" id="i1" placeholder="ชื่อสินค้า" type="text">
+              <input class="inpt" id="i2" placeholder="ราคา" type="number">
+              <input class="inpt" id="i3" placeholder="จำนวนสินค้า" type="number">
+              <input class="inpt" id="i4" placeholder="ประเภท" type="text">
+              <button class="btn1" onclick="addwarter()">บันทึก</button>
+              <button class="btn2" onclick="goPage('/')">ยกเลิก</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="/js/addwarter.js"></script>
+</body>
+</html>
